@@ -102,6 +102,27 @@ Everything profiled for FCC (Federal Communications Commission) is published on 
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [FCC (Federal Communications Commission) Agentic Access](https://apis.io/agentic-access/fcc/fcc-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [AreaResponse](https://apis.io/schemas/fcc/fcc-area-response/)
+- [BlockResponse](https://apis.io/schemas/fcc/fcc-block-response/)
+- [Filing](https://apis.io/schemas/fcc/fcc-filing/)
+- [View](https://apis.io/schemas/fcc/fcc-view/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Fcc Context](https://apis.io/jsonld/fcc/fcc-context/)
+
 #### Collections (12)
 
 Postman and Open Collection request collections.
@@ -119,29 +140,36 @@ Postman and Open Collection request collections.
 - [FCC Contours Profile API](https://apis.io/collections/fcc/open-fcc-profile-api/)
 - [FCC Contours Projection API](https://apis.io/collections/fcc/open-fcc-projection-api/)
 
-#### Security (1)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [FCC (Federal Communications Commission) API Rules](https://apis.io/rules/fcc/fcc-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Fcc Domain Security](https://apis.io/security/fcc/fcc-domain-security/)
+- [FCC (Federal Communications Commission) Authentication](https://apis.io/security/fcc/fcc-authentication/)
+- [FCC (Federal Communications Commission) Domain Security](https://apis.io/security/fcc/fcc-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Fcc Plans Pricing](https://apis.io/plans/fcc/fcc-plans-pricing/)
+- [FCC (Federal Communications Commission) Plans Pricing](https://apis.io/plans/fcc/fcc-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Fcc Rate Limits](https://apis.io/rate-limits/fcc/fcc-rate-limits/)
+- [FCC (Federal Communications Commission) Rate Limits](https://apis.io/rate-limits/fcc/fcc-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Fcc Finops](https://apis.io/finops/fcc/fcc-finops/)
+- [FCC (Federal Communications Commission) Finops](https://apis.io/finops/fcc/fcc-finops/)
 
 ## Where to find this API
 
@@ -157,18 +185,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 27.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 46.8 |
-| Contract governance | 0.0 |
-| Operational transparency | 21.1 |
+| Contract quality | 54.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 26.3 |
+| Access clarity | 21.3 |
 
-**Agent readiness 18.6** — agent-aware
+**Agent readiness 24.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -179,7 +207,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -191,8 +219,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 8.3** — Telecommunications
+**Regulatory alignment 3.3** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fcc/](https://apis.io/providers/fcc/).
 
